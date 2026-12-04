@@ -6,3 +6,7 @@
 
 # Default Repository Owner
 * @elhub/team-devxp
+
+# Frontend lint configuration
+/resources/biome.json @elhub/team-devxp @elhub/chapter-ui
+/resources/.stylelintrc.json @elhub/team-devxp @elhub/chapter-ui
