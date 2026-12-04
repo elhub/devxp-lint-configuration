@@ -100,7 +100,6 @@ EDITORCONFIG_EDITORCONFIG_CHECKER_ARGUMENTS:
   - '-config'
   - '/tmp/.editorconfig-checker.json'
 
-# Use the shared Stylelint rules without replacing a workspace config.
 CSS_STYLELINT_CONFIG_FILE: LINTER_DEFAULT
 CSS_STYLELINT_PRE_COMMANDS:
   - command: >
